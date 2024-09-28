@@ -4,4 +4,4 @@ If you own a SAAS and are willing to communicate your product's features in a cl
 
 In the event that your customers do need help, then I want to help you create the best resource for your company. As evident in the successive documentation, I'm familiar with every method of communication including adding tables of contents, linking to videos, adding images and infographics, adding tables, adding an email link, and much more. 
 
-If you have any specific requests, let's talk about it!
+If you have any specific requests, let's talk about it.
